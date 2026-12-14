@@ -2,7 +2,6 @@ import {
   Download,
   Calendar,
   Clock,
-  CheckSquare,
   Zap,
   HardDrive,
   Cpu,
@@ -95,90 +94,12 @@ export const HomePage = () => {
           <span>Modo oscuro nativo • Anclable al reloj</span>
         </div>
 
-        <div className="rounded-xl border border-[#e3e2de] bg-[#0c1017] p-4 sm:p-6 text-white shadow-sm overflow-hidden">
-          {/* Header of the simulated desktop app */}
-          <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-            <div className="flex items-center gap-2">
-              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-              <span className="text-xs font-semibold text-slate-300 pl-2">ScreenNotes</span>
-            </div>
-
-            {/* Google Calendar indicator */}
-            <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs">
-              <Clock className="w-3.5 h-3.5" />
-              <span>En 20m: Daily Standup & Review</span>
-            </div>
-          </div>
-
-          {/* Days bar */}
-          <div className="grid grid-cols-7 gap-1.5 mb-4 text-center text-xs">
-            {['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB', 'DOM'].map((d, i) => (
-              <div
-                key={d}
-                className={`py-1.5 rounded text-[11px] font-semibold ${
-                  i === 0
-                    ? 'bg-sky-500/20 text-sky-300 border border-sky-500/30'
-                    : 'bg-white/5 text-slate-400'
-                }`}
-              >
-                {d}
-              </div>
-            ))}
-          </div>
-
-          {/* Daily focus banner */}
-          <div className="mb-4 p-2.5 rounded-md bg-white/5 border border-white/10 flex items-center justify-between text-xs">
-            <div className="flex items-center gap-2">
-              <span className="text-slate-400">Foco del día:</span>
-              <span className="font-medium text-white px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
-                Desarrollo Backend & Integraciones
-              </span>
-            </div>
-            <span className="text-[11px] text-slate-400">3 tareas hoy</span>
-          </div>
-
-          {/* Time block and notes */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div className="p-3 rounded-md bg-white/5 border border-white/10 space-y-2 text-xs">
-              <div className="flex items-center justify-between text-sky-400 font-semibold">
-                <span className="flex items-center gap-1.5">
-                  <Clock className="w-3.5 h-3.5" /> 09:00 - 13:00
-                </span>
-                <span className="text-[10px] text-slate-400">BLOQUE MATUTINO</span>
-              </div>
-              <div className="space-y-1.5 text-slate-300 text-[11px]">
-                <div className="flex items-center gap-2">
-                  <CheckSquare className="w-3.5 h-3.5 text-sky-400" />
-                  <span>Revisar tickets de soporte y backlog</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckSquare className="w-3.5 h-3.5 text-sky-400" />
-                  <span>Validar flujo OAuth 2.0 con Google</span>
-                </div>
-                <div className="flex items-center gap-2 text-slate-400">
-                  <div className="w-3.5 h-3.5 rounded border border-slate-600" />
-                  <span>Publicar nueva versión compilada</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="p-3 rounded-md bg-amber-500/10 border border-amber-500/20 space-y-2 text-xs">
-              <div className="flex items-center justify-between text-amber-300 font-medium">
-                <span>📝 Nota Rápida (Markdown)</span>
-                <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-200">
-                  Color Amber
-                </span>
-              </div>
-              <p className="text-[11px] text-slate-200 leading-relaxed">
-                Recordar verificar la verificación de privacidad de Google y revisar los endpoints antes de enviar la app a producción.
-              </p>
-              <div className="text-[10px] text-slate-400 pt-1 border-t border-white/5">
-                Guardado automáticamente en LocalStorage
-              </div>
-            </div>
-          </div>
+        <div className="rounded-xl border border-[#e3e2de] bg-[#f7f6f3] p-6 sm:p-10 flex justify-center">
+          <img
+            src="/app-preview.png"
+            alt="Interfaz real de la aplicación de escritorio ScreenNotes mostrando Rutina & Focus, Próximo Evento de Google Calendar, Foco Principal y Hábitos"
+            className="w-full max-w-[380px] rounded-xl shadow-2xl border border-[#27272a]"
+          />
         </div>
       </section>
 
